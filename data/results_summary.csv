@@ -1,0 +1,2 @@
+project,model,max_depth,cv_accuracy_mean,cv_accuracy_std,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc
+05,Decision tree,6,0.985427421264504,0.0030552180585645765,0.9854227405247813,0.9862393221273078,0.9852603714558283,0.9862048773766878
